@@ -1,0 +1,4 @@
+/debugger/build/CMakeFiles/libelfin.dir
+/debugger/build/CMakeFiles/debugger.dir
+/debugger/build/CMakeFiles/edit_cache.dir
+/debugger/build/CMakeFiles/rebuild_cache.dir
